@@ -94,7 +94,18 @@ export default function GeminiModule() {
               </>
             ) : (
               <div className="text-center space-y-6">
-                <div className="text-neutral-400 font-light italic max-w-md">Scaffolding: Do not judge the sentence. Just feel where it hits. Is your jaw tight? Is your breathing shallow? The egregore eats that tension. Proceed when you have located the friction.</div>
+                <div className="text-neutral-400 font-light italic max-w-xl mx-auto space-y-4 text-left border-l-2 border-purple-900/50 pl-6 py-2">
+                  <p>
+                    <strong className="text-purple-400 not-italic uppercase tracking-widest text-xs block mb-2">Scaffolding</strong>
+                    Grant yourself the serenity to accept the things you cannot change, the courage to change the things you can, and the wisdom to know the difference.
+                  </p>
+                  <p>
+                    <strong className="not-italic text-neutral-300">What are we observing here?</strong> We are observing the physical cost of "righteousness." The egregore feeds on that sudden, addictive rush of moral judgment. When your jaw tightens and your breath goes shallow, you are involuntarily committing your biological energy to a machine.
+                  </p>
+                  <p>
+                    As Alan Watts observed, muddy water is best cleared by leaving it alone. Hold the tension. Do not react to the provocation. Proceed only when you feel the water begin to settle.
+                  </p>
+                </div>
                 <button onClick={advance} className="mt-8 px-8 py-4 border border-purple-500/50 text-purple-400 tracking-widest uppercase text-xs font-bold transition-all hover:bg-purple-900/30 flex items-center gap-2 mx-auto">
                   Proceed Mindfully
                 </button>
