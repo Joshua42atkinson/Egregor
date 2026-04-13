@@ -211,17 +211,17 @@ export default function LandingPage() {
           <h2 className="text-2xl md:text-3xl font-black text-white tracking-widest uppercase mb-6 border-l-4 border-neutral-600 pl-4">About The Architectural Project</h2>
           <div className="space-y-6 text-neutral-400 font-light leading-relaxed max-w-4xl">
             <p>
-              This instructional application was architected by <strong>Joshua D. Atkinson</strong>, a Master's Candidate in Learning Design & Technology at Purdue University (2026).
+              This application was built by <strong>Joshua M. Atkinson</strong>, a Master's student in Learning Design & Technology at Purdue University (2026).
             </p>
             <p className="p-4 bg-[#050505] border border-neutral-800/50 rounded-lg">
               <strong className="text-neutral-300 uppercase tracking-widest text-xs mb-1 block">Course Alignment</strong>
-              EDCI 55201 — GenAI Platform Evaluation Assignment / GenAI Learning Activity Assignment (Spring 2026).
+              EDCI 55201 (AI in Education) — Week 5: GenAI Platform Evaluation Assignment (Spring 2026).
             </p>
             <p>
-              This platform functions as both a highly immersive learning environment and the capstone technical deliverable for evaluating generative AI platforms in educational contexts. Each module inside the lab was individually conceptualized and coded to reflect the underlying pedagogical, psychological, and mechanical traits of three major AI models (Gemini ⚡️, Copilot 🧠, DeepSeek 🔬).
+              Created as a rapid weekend experiment for this elective, the Egregore Lab serves as a creative submission for evaluating generative AI platforms. Each module was conceptualized to reflect the underlying pedagogical and mechanical traits of three major AI models (Gemini ⚡️, Copilot 🧠, DeepSeek 🔬).
             </p>
             <p>
-              For complete documentation of the Trinity AI OS architecture and Joshua's broader instructional design portfolio, please visit <a href="https://ldtatkinson.com" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 underline underline-offset-4 decoration-purple-500/30 transition-colors">ldtatkinson.com</a>.
+              For my primary capstone system (The Trinity Sovereign AI OS) and my broader instructional design portfolio, please visit <a href="https://ldtatkinson.com" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-300 underline underline-offset-4 decoration-purple-500/30 transition-colors">ldtatkinson.com</a>.
             </p>
           </div>
         </div>
